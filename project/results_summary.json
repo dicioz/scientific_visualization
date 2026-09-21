@@ -1,0 +1,192 @@
+{
+  "n_molecular_patients": 137,
+  "n_definite_outcome": 117,
+  "n_living_definite": 41,
+  "n_deceased": 76,
+  "coverage": {
+    "mRNA": 1.0,
+    "miRNA": 0.3515432397157635,
+    "circRNA": 1.0,
+    "Proteome": 0.7544085413101633,
+    "Phosphoproteome": 0.6796045407952958,
+    "SCNA": 0.9992332576247047
+  },
+  "final_k": 3,
+  "cluster_sizes": [
+    29,
+    39,
+    69
+  ],
+  "ari_single_vs_integrated": {
+    "mRNA": 0.2068711261802328,
+    "miRNA": 0.15569862733610831,
+    "circRNA": 0.049359407068033094,
+    "Proteome": 0.3054487647840257,
+    "Phosphoproteome": 0.27183745417782207,
+    "SCNA": -0.01013962636427535
+  },
+  "metrics_by_k": [
+    {
+      "k": 2,
+      "silhouette": 0.13792965565937965,
+      "davies_bouldin": 2.5456344776617095,
+      "calinski_harabasz": 15.179817103643247,
+      "stability_ari": 0.9942109940146376,
+      "min_size": 39,
+      "sizes": [
+        98,
+        39
+      ]
+    },
+    {
+      "k": 3,
+      "silhouette": 0.06312006406060613,
+      "davies_bouldin": 2.6335445903553505,
+      "calinski_harabasz": 13.06563165907887,
+      "stability_ari": 0.7584477738708225,
+      "min_size": 29,
+      "sizes": [
+        29,
+        39,
+        69
+      ]
+    },
+    {
+      "k": 4,
+      "silhouette": 0.03500897159431794,
+      "davies_bouldin": 2.270708044061548,
+      "calinski_harabasz": 13.324703924148604,
+      "stability_ari": 0.8577256470612504,
+      "min_size": 14,
+      "sizes": [
+        31,
+        24,
+        14,
+        68
+      ]
+    },
+    {
+      "k": 5,
+      "silhouette": 0.02399803870055507,
+      "davies_bouldin": 2.041284242359219,
+      "calinski_harabasz": 13.120165069327138,
+      "stability_ari": 0.7268852533333404,
+      "min_size": 9,
+      "sizes": [
+        22,
+        23,
+        59,
+        9,
+        24
+      ]
+    },
+    {
+      "k": 6,
+      "silhouette": 0.021196496709867556,
+      "davies_bouldin": 1.8998831689814948,
+      "calinski_harabasz": 14.167973589197533,
+      "stability_ari": 0.7571048322534085,
+      "min_size": 9,
+      "sizes": [
+        16,
+        46,
+        22,
+        9,
+        24,
+        20
+      ]
+    },
+    {
+      "k": 7,
+      "silhouette": 0.01650630547529067,
+      "davies_bouldin": 1.6721318336710365,
+      "calinski_harabasz": 14.543387804939405,
+      "stability_ari": 0.6375603888425008,
+      "min_size": 8,
+      "sizes": [
+        18,
+        46,
+        20,
+        18,
+        15,
+        12,
+        8
+      ]
+    },
+    {
+      "k": 8,
+      "silhouette": 0.015597196402996234,
+      "davies_bouldin": 1.6034324153306396,
+      "calinski_harabasz": 15.171524895355672,
+      "stability_ari": 0.5584841103322675,
+      "min_size": 8,
+      "sizes": [
+        15,
+        20,
+        17,
+        11,
+        40,
+        8,
+        16,
+        10
+      ]
+    }
+  ],
+  "final_clustering_metrics": {
+    "k": 3,
+    "silhouette": 0.06312006406060613,
+    "davies_bouldin": 2.6335445903553505,
+    "calinski_harabasz": 13.06563165907887,
+    "stability_ari": 0.7584477738708225,
+    "min_size": 29,
+    "sizes": [
+      29,
+      39,
+      69
+    ]
+  },
+  "within_similarity_mean": 0.2887148298675047,
+  "between_similarity_mean": 0.221111411995808,
+  "bmi_kruskal_p": 0.23278896904410176,
+  "prediction_auc_repeated_cv": 0.7448652118100129,
+  "prediction_confusion_matrix_rows_true_living_deceased_cols_pred_living_deceased": [
+    [
+      27,
+      14
+    ],
+    [
+      25,
+      51
+    ]
+  ],
+  "prediction_sensitivity_deceased": 0.6710526315789473,
+  "prediction_specificity_living": 0.6585365853658537,
+  "top_candidate_biomarkers": [
+    "mRNA:MYO1A",
+    "Phosphoproteome:PIGR",
+    "mRNA:MYO7B",
+    "mRNA:BTNL8"
+  ],
+  "top_biomarker_stats": [
+    {
+      "feature": "mRNA:MYO1A",
+      "p": 4.3493890315028937e-07,
+      "rank_biserial": -0.5680359435173299
+    },
+    {
+      "feature": "Phosphoproteome:PIGR",
+      "p": 4.049020356608312e-05,
+      "rank_biserial": -0.4614890885750963
+    },
+    {
+      "feature": "mRNA:MYO7B",
+      "p": 2.3932958693150108e-05,
+      "rank_biserial": -0.4749679075738126
+    },
+    {
+      "feature": "mRNA:BTNL8",
+      "p": 3.577025618909147e-05,
+      "rank_biserial": -0.4646983311938383
+    }
+  ]
+}
